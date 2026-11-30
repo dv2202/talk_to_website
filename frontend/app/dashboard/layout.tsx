@@ -58,7 +58,10 @@ export default function DashboardLayout({
                 }
                 return;
             }
-            router.replace("/login");
+            // Clear the (stale) cookie first, or proxy.ts redirects /login back here.
+            void signOut().finally(() => {
+                if (!cancelled) router.replace("/login");
+            });
         });
 
         return () => {

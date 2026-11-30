@@ -43,6 +43,9 @@ export default function AdminLayout({
             }
 
             if (!current) {
+                // Clear the (stale) cookie first, or proxy.ts redirects /login back here.
+                await signOut();
+                if (cancelled) return;
                 router.replace("/login?callbackUrl=/admin");
                 return;
             }

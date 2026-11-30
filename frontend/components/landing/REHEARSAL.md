@@ -1,6 +1,6 @@
 # HeroDemo rehearsal
 
-Landing-page hero built with the Stageshow kit (`components/stageshow/kit`, vendored from `.agents/skills/stageshow/kit`).
+Landing-page hero built with the Stageshow kit (`components/stageshow/kit`, vendored from the stageshow skill's `kit/`).
 
 ## Story
 
